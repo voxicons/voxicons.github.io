@@ -35,13 +35,13 @@ function renderIcons(filter = "") {
             const id = `${category}${i}`;
 
             card.innerHTML = `
-                <img src="https://voxelforge-oss.github.io${icon.src}" 
+                <img src="https://voxicons.github.io${icon.src}" 
                      alt="${icon.name}" 
                      loading="lazy"
                      onclick="openBadgeModal('${icon.src}')">
 
                 <div class="url" 
-                     data-url="https://voxelforge-oss.github.io${icon.src}" 
+                     data-url="https://voxicons.github.io${icon.src}" 
                      id="${id}">
                      ${icon.name}
                 </div>
@@ -79,7 +79,7 @@ function copyUrl(id, type) {
     const relativeUrl = urlDiv.getAttribute("data-url").trim();
 
     // Always build absolute URL safely
-    const fullUrl = new URL(relativeUrl, 'https://voxelforge-oss.github.io/voxicons');
+    const fullUrl = new URL(relativeUrl, 'https://voxicons.github.io/voxicons');
 
     // Get clean icon name only
     const alt = urlDiv.textContent.trim();
@@ -129,7 +129,7 @@ document.getElementById("modalUrlInput").addEventListener("input", e => {
         
         preview.innerHTML =
             `<a href="${url}" target="_blank">
-                <img src="https://voxelforge-oss.github.io${currentModalIcon}" alt="Badge Preview">
+                <img src="https://voxicons.github.io${currentModalIcon}" alt="Badge Preview">
              </a>`;
     } else {
         preview.innerHTML = "";
@@ -147,7 +147,7 @@ function copyBadge(type) {
         return;
     }
 
-    const fullImageUrl = 'https://voxelforge-oss.github.io' + currentModalIcon;
+    const fullImageUrl = 'https://voxicons.github.io' + currentModalIcon;
 
     let text = "";
 
