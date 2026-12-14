@@ -81,7 +81,35 @@
 </footer>
 
 <button id="backToTop" onclick="scrollToTop()">↑ Back to Top</button>
-
+<section class="vfs-connect" aria-labelledby="vfs-connect-title">
+  <style>
+    .vfs-connect {
+      --vfs-text: #1f2328;
+      margin: 0; padding: 8px 0 16px;
+    }
+    @media (prefers-color-scheme: dark) { .vfs-connect { --vfs-text: #ffffff; } }
+    .vfs-connect h2 { margin: 0 0 12px; font-size: 22px; font-weight: 800; line-height: 1.25; color: var(--vfs-text); }
+    .vfs-connect ul { display: flex; flex-wrap: wrap; gap: 14px; margin: 0; padding: 0; list-style: none; }
+    .vfs-connect li { margin: 0; padding: 0; }
+    .vfs-connect a { display: block; line-height: 0; text-decoration: none; }
+    .vfs-connect a:hover img, .vfs-connect a:focus-visible img { transform: translateY(-2px); }
+    .vfs-connect a:focus-visible { outline: 3px solid #4fd1c5; outline-offset: 4px; }
+    .vfs-connect img { display: block; width: 40px; height: 40px; image-rendering: pixelated; transition: transform .1s; }
+  </style>
+  <h2 id="vfs-connect-title">Connect with Voxel Forge Studios</h2>
+  <ul>
+    <li><a href="https://discord.gg/kXbktKQtRD#" target="_blank" rel="noopener" aria-label="Discord" title="Discord">
+      <img src="https://voxicons.github.io/voxicons/voxicons/icons-64/brands/discord.png" alt="" width="40" height="40" loading="lazy"></a></li>
+    <li><a href="https://www.youtube.com/@VoxelForgeStudiosYT" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube">
+      <img src="https://voxicons.github.io/voxicons/voxicons/icons-64/brands/youtube.png" alt="" width="40" height="40" loading="lazy"></a></li>
+    <li><a href="https://www.instagram.com/voxelforgestudios" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+      <img src="https://voxicons.github.io/voxicons/voxicons/icons-64/brands/instagram.png" alt="" width="40" height="40" loading="lazy"></a></li>
+    <li><a href="https://x.com/_voxelforge" target="_blank" rel="noopener" aria-label="X" title="X">
+      <img src="https://voxicons.github.io/voxicons/voxicons/icons-64/brands/x.png" alt="" width="40" height="40" loading="lazy"></a></li>
+    <li><a href="https://www.planetminecraft.com/member/voxel_forge_studios/" target="_blank" rel="noopener" aria-label="Planet Minecraft" title="Planet Minecraft">
+      <img src="https://voxicons.github.io/voxicons/voxicons/icons-64/brands/planet-minecraft.png" alt="planet Minecraft" width="40" height="40" loading="lazy"></a></li>
+  </ul>
+</section>
 <!-- Badge generator modal -->
 <div id="badgeModal" class="modal">
     <div class="modal-content">
