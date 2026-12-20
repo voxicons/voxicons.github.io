@@ -13,8 +13,6 @@ Use them freely in your projects, embed in your site, mod page, or documentation
 - Social badges: **Follow on X, Instagram, Discord, YouTube**
 - Pixel-art style, 64x64 icons and long horizontal badges
 - Ready to embed with direct URLs
-- JSON-driven architecture for easy future expansion
-
 ---
 
 ## How to Use
