@@ -24,11 +24,11 @@ Simply click the **Copy URL** button next to the badge or icon you want to use.
 
 ### 2. Embed in HTML
 ```html
-<img src="![https://voxelforge-oss.github.ioFabric](/voxicons/voxicons/badges/fabric.png)" alt="Fabric">
+<img src="https://voxicons.github.io/voxicons/voxicons/badges/fabric.png" alt="Fabric">
 ```
 ### 2. Embed in MARKDOWN
 ```md
-![Fabric](![https://voxelforge-oss.github.ioFabric](/voxicons/voxicons/badges/fabric.png))
+![Fabric](https://voxicons.github.io/voxicons/voxicons/badges/fabric.png)
 ```
 ex. 
 ![Fabric](https://voxelforge-oss.github.io/voxicons/voxicons/badges/fabric.png)
