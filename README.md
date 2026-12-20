@@ -17,7 +17,7 @@ Use them freely in your projects, embed in your site, mod page, or documentation
 
 ---
 
-## 📦 How to Use
+## How to Use
 
 ### Go to [the web site](https://voxicons.github.io/voxicons/)
 
@@ -51,7 +51,7 @@ Use the “Generate Badge” button to wrap an icon in a link to your project.
 
 ## License
 
-Voxicons is free to use in any project, including commercial.
+Voxicons is free to use in any project, including commercial. Embed anywhere you need some pixel art icons.
 
 ### Restrictions:
 
@@ -61,17 +61,23 @@ Voxicons is free to use in any project, including commercial.
 
 - Modification is allowed within your own projects
 
-See LICENSE.txt for full details.
+See LICENSE for full details.
 
 ### Links
 
-[Voxicons](https://voxelforge-oss.github.io/voxicons/)
+[Voxicons](https://voxicons.github.io/voxicons/)
 
 --- 
 
 [Voxel Forge Studios](https://voxelforgestudios.com)
 
 ---
+
+Other Minecraft products by us. 
+
+[GIFMC](https://gifmc.com) an easy tool to make Gifs for your mod pages.
+
+
 
 Voxicons is an independent project and is not affiliated with, endorsed by, or sponsored by Mojang AB or Microsoft.
 
